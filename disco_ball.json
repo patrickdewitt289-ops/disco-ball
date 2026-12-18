@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "powered=false": { "model": "discoball:block/disco_ball" },
+    "powered=true": { "model": "discoball:block/disco_ball_lit" }
+  }
+}

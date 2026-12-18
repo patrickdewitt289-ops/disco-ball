@@ -1,0 +1,7 @@
+{
+  "parent": "discoball:block/disco_ball",
+  "textures": {
+    "ball": "discoball:block/disco_ball_lit",
+    "particle": "discoball:block/disco_ball_lit"
+  }
+}
